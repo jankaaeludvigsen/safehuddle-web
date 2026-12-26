@@ -1,0 +1,197 @@
+{
+  "version": 1,
+  "entries": [
+    {
+      "url": "assets/AssetManifest.368b40d0.bin",
+      "hash": "368b40d0",
+      "size": 1560,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/AssetManifest.bin.e851b39d.json",
+      "hash": "e851b39d",
+      "size": 2082,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/FontManifest.d83a208a.json",
+      "hash": "d83a208a",
+      "size": 391,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/NOTICES.a5fe36ac",
+      "hash": "a5fe36ac",
+      "size": 1429135,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/google_fonts/Inter-Bold.76121a34.ttf",
+      "hash": "76121a34",
+      "size": 326444,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/google_fonts/Inter-Medium.36a36ff7.ttf",
+      "hash": "36a36ff7",
+      "size": 325280,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/google_fonts/Inter-Regular.15b294b6.ttf",
+      "hash": "15b294b6",
+      "size": 324796,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/google_fonts/Inter-SemiBold.334bb2c5.ttf",
+      "hash": "334bb2c5",
+      "size": 326024,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/google_fonts/OFL-Inter.5b9321a4.txt",
+      "hash": "5b9321a4",
+      "size": 4377,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/google_fonts/OFL-SpaceGrotesk.564ce565.txt",
+      "hash": "564ce565",
+      "size": 4495,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/google_fonts/SpaceGrotesk-Bold.22eb3cc8.ttf",
+      "hash": "22eb3cc8",
+      "size": 69284,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/google_fonts/SpaceGrotesk-Medium.b997a6d2.ttf",
+      "hash": "b997a6d2",
+      "size": 69392,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/google_fonts/SpaceGrotesk-Regular.7821207a.ttf",
+      "hash": "7821207a",
+      "size": 69336,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/google_fonts/SpaceGrotesk-SemiBold.dc709777.ttf",
+      "hash": "dc709777",
+      "size": 69332,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/fonts/MaterialIcons-Regular.d959811e.otf",
+      "hash": "d959811e",
+      "size": 8896,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/packages/cupertino_icons/assets/CupertinoIcons.9d8d1c5e.ttf",
+      "hash": "9d8d1c5e",
+      "size": 844,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/packages/flutter_map/lib/assets/flutter_map_logo.6051ae42.png",
+      "hash": "6051ae42",
+      "size": 2424,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/packages/flutter_map/lib/assets/fonts/icons/AttributionLayerInfoIcons.c2737db1.ttf",
+      "hash": "c2737db1",
+      "size": 2288,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/packages/material_ui/shaders/ink_sparkle.2dca5ab9.frag",
+      "hash": "2dca5ab9",
+      "size": 8890,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/shaders/ink_sparkle.2dca5ab9.frag",
+      "hash": "2dca5ab9",
+      "size": 8890,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/shaders/stretch_effect.ab412f07.frag",
+      "hash": "ab412f07",
+      "size": 6737,
+      "urlHashed": true
+    },
+    {
+      "url": "favicon.png",
+      "hash": "7ab2525f",
+      "size": 917,
+      "urlHashed": false
+    },
+    {
+      "url": "flutter.js",
+      "hash": "d2e7708f",
+      "size": 13169,
+      "urlHashed": false
+    },
+    {
+      "url": "flutter_bootstrap.js",
+      "hash": "e3cd3b25",
+      "size": 14582,
+      "urlHashed": false
+    },
+    {
+      "url": "icons/Icon-192.png",
+      "hash": "3dce9907",
+      "size": 5292,
+      "urlHashed": false
+    },
+    {
+      "url": "icons/Icon-512.png",
+      "hash": "baccb205",
+      "size": 8252,
+      "urlHashed": false
+    },
+    {
+      "url": "icons/Icon-maskable-192.png",
+      "hash": "d2c842e2",
+      "size": 5594,
+      "urlHashed": false
+    },
+    {
+      "url": "icons/Icon-maskable-512.png",
+      "hash": "6aee06cd",
+      "size": 20998,
+      "urlHashed": false
+    },
+    {
+      "url": "index.html",
+      "hash": "f4f20084",
+      "size": 2276,
+      "urlHashed": false
+    },
+    {
+      "url": "main.dart.4764c080.js",
+      "hash": "4764c080",
+      "size": 3652145,
+      "urlHashed": true
+    },
+    {
+      "url": "manifest.json",
+      "hash": "9ff67fe3",
+      "size": 916,
+      "urlHashed": false
+    },
+    {
+      "url": "version.json",
+      "hash": "cb5673ed",
+      "size": 90,
+      "urlHashed": false
+    }
+  ]
+}
